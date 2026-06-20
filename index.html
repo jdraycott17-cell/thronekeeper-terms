@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service — The Thronekeeper</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0f0f10;
+    --ink-2: #3a3a3f;
+    --ink-3: #7a7a85;
+    --surface: #ffffff;
+    --surface-2: #f5f5f7;
+    --border: #e4e4e8;
+    --accent: #5865F2;
+    --accent-soft: #eef0fe;
+    --accent-dark: #3d4bdb;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--ink);
+    background: var(--surface);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ── */
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+  }
+
+  .header-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 3rem 0 2.5rem;
+  }
+
+  .bot-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 1.25rem;
+  }
+
+  .bot-badge svg {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--ink);
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+  }
+
+  .meta {
+    font-size: 14px;
+    color: var(--ink-3);
+  }
+
+  .meta span {
+    display: inline-block;
+    margin-right: 1.5rem;
+  }
+
+  /* ── Layout ── */
+  .layout {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 4rem;
+    align-items: start;
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+  }
+
+  /* ── Sidebar nav ── */
+  .sidebar {
+    position: sticky;
+    top: 2rem;
+  }
+
+  .sidebar p {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 0.75rem;
+  }
+
+  .sidebar nav a {
+    display: block;
+    font-size: 13px;
+    color: var(--ink-2);
+    text-decoration: none;
+    padding: 4px 0;
+    border-left: 2px solid transparent;
+    padding-left: 12px;
+    margin-left: -12px;
+    transition: color 0.15s, border-color 0.15s;
+  }
+
+  .sidebar nav a:hover {
+    color: var(--accent);
+    border-left-color: var(--accent);
+  }
+
+  /* ── Content ── */
+  .content section {
+    margin-bottom: 3rem;
+  }
+
+  .content section:last-child {
+    margin-bottom: 0;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+
+  h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+  }
+
+  p {
+    color: var(--ink-2);
+    margin-bottom: 1rem;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0.75rem 0 1rem;
+  }
+
+  ul li {
+    color: var(--ink-2);
+    padding: 4px 0 4px 1.25rem;
+    position: relative;
+    font-size: 15px;
+  }
+
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 13px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: 0.5;
+  }
+
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.25rem;
+    margin: 1.25rem 0;
+  }
+
+  .callout p {
+    font-size: 14px;
+    color: var(--accent-dark);
+    margin: 0;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 3rem 0;
+  }
+
+  /* ── Footer ── */
+  footer {
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    padding: 2rem;
+    text-align: center;
+  }
+
+  footer p {
+    font-size: 13px;
+    color: var(--ink-3);
+    margin: 0;
+  }
+
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  /* ── Mobile ── */
+  @media (max-width: 680px) {
+    .layout {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      padding-top: 2rem;
+    }
+    .sidebar {
+      position: static;
+      background: var(--surface-2);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+    }
+    h1 { font-size: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="bot-badge">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057.1 18.08.11 18.1.132 18.115a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg>
+      Discord Bot
+    </div>
+    <h1>Terms of Service</h1>
+    <div class="meta">
+      <span>The Thronekeeper</span>
+      <span>Last updated: June 2026</span>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <p>On this page</p>
+    <nav>
+      <a href="#acceptance">Acceptance</a>
+      <a href="#what-we-collect">What we collect</a>
+      <a href="#how-we-use-it">How we use it</a>
+      <a href="#ai-features">AI features</a>
+      <a href="#moderation">Moderation</a>
+      <a href="#music">Music</a>
+      <a href="#user-conduct">User conduct</a>
+      <a href="#data-retention">Data retention</a>
+      <a href="#disclaimers">Disclaimers</a>
+      <a href="#changes">Changes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+
+    <section id="acceptance">
+      <div class="section-label">Section 1</div>
+      <h2>Acceptance of these terms</h2>
+      <p>By using The Thronekeeper ("the Bot") in any Discord server, you agree to these Terms of Service. If you do not agree, please ask a server administrator to restrict your access to the Bot's commands.</p>
+      <p>These terms apply to all users who interact with the Bot, including server administrators who configure it.</p>
+    </section>
+
+    <section id="what-we-collect">
+      <div class="section-label">Section 2</div>
+      <h2>What we collect</h2>
+      <p>The Bot collects and stores the following data in order to function:</p>
+      <ul>
+        <li>Your Discord user ID (a numerical identifier, not your username)</li>
+        <li>Message counts per week, per server — we count messages but do not store their content</li>
+        <li>Time spent in voice channels, measured in minutes</li>
+        <li>Games detected as active via your Discord presence status, and the duration of each session</li>
+        <li>Warning records issued by server moderators, including the reason provided</li>
+        <li>Server configuration settings set by administrators (role IDs, channel IDs, welcome messages)</li>
+      </ul>
+      <div class="callout">
+        <p>We never read, store, or log the content of your messages. Message counts are incremented as a number only.</p>
+      </div>
+    </section>
+
+    <section id="how-we-use-it">
+      <div class="section-label">Section 3</div>
+      <h2>How we use your data</h2>
+      <p>All data collected is used solely to provide the Bot's features:</p>
+      <ul>
+        <li>Weekly leaderboard announcements showing top chatters, most played games, and most active members</li>
+        <li>Lifetime statistics accessible via <code>!lifetimestats</code> and <code>!serverlifetime</code></li>
+        <li>Moderation records to help server administrators manage their communities</li>
+        <li>Auto-role assignment and welcome messages for new members</li>
+      </ul>
+      <p>Your data is never sold, shared with third parties, or used for advertising purposes.</p>
+    </section>
+
+    <section id="ai-features">
+      <div class="section-label">Section 4</div>
+      <h2>AI features</h2>
+      <p>The Bot offers optional AI-powered commands (<code>!ask</code> and <code>!imagine</code>) powered by OpenAI's API. By using these commands:</p>
+      <ul>
+        <li>Your message content is sent to OpenAI's servers to generate a response</li>
+        <li>A short conversation history (up to 10 messages) is retained in memory per user session to enable follow-up questions — this is cleared when the Bot restarts or when you use <code>!clearmemory</code></li>
+        <li>OpenAI's own <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a> applies to any content processed by their API</li>
+      </ul>
+      <p>Do not share sensitive personal information, passwords, or confidential data through AI commands.</p>
+    </section>
+
+    <section id="moderation">
+      <div class="section-label">Section 5</div>
+      <h2>Moderation tools</h2>
+      <p>Server administrators and moderators may use the Bot to kick, ban, mute, or warn members. By being present in a server that uses the Bot:</p>
+      <ul>
+        <li>You acknowledge that moderation actions may be taken against your account by server staff</li>
+        <li>Warning records are stored persistently and may be viewed by server administrators</li>
+        <li>The Bot operator is not responsible for how server administrators choose to use moderation features</li>
+      </ul>
+    </section>
+
+    <section id="music">
+      <div class="section-label">Section 6</div>
+      <h2>Music playback</h2>
+      <p>The Bot can play audio from YouTube URLs in voice channels. You are responsible for ensuring that any content you request complies with YouTube's Terms of Service and applicable copyright law. The Bot operator accepts no liability for copyright infringement resulting from user requests.</p>
+    </section>
+
+    <section id="user-conduct">
+      <div class="section-label">Section 7</div>
+      <h2>User conduct</h2>
+      <p>When using the Bot you must not:</p>
+      <ul>
+        <li>Attempt to exploit, abuse, or circumvent the Bot's functionality</li>
+        <li>Use AI commands to generate harmful, illegal, or abusive content</li>
+        <li>Use the Bot to harass, threaten, or target other users</li>
+        <li>Attempt to extract data about other users beyond what the Bot's commands publicly display</li>
+      </ul>
+      <p>Violation of these rules may result in being blocked from using the Bot at the discretion of server administrators or the Bot operator.</p>
+    </section>
+
+    <section id="data-retention">
+      <div class="section-label">Section 8</div>
+      <h2>Data retention and deletion</h2>
+      <p>Weekly stats are automatically merged into lifetime totals each Monday and the weekly records are then cleared. Lifetime stats are stored indefinitely unless you request deletion.</p>
+      <p>To request deletion of your personal data, contact the server administrator or the Bot operator directly. Upon a valid request, your user ID and associated stats will be removed from all stored files within a reasonable timeframe.</p>
+      <p>Warning records can only be deleted by a server administrator.</p>
+    </section>
+
+    <section id="disclaimers">
+      <div class="section-label">Section 9</div>
+      <h2>Disclaimers</h2>
+      <p>The Bot is provided as-is, without warranty of any kind. We do not guarantee uninterrupted availability and accept no liability for any loss or damage arising from your use of the Bot.</p>
+      <p>The Bot is an independent project and is not affiliated with, endorsed by, or officially connected to Discord Inc. or OpenAI.</p>
+    </section>
+
+    <section id="changes">
+      <div class="section-label">Section 10</div>
+      <h2>Changes to these terms</h2>
+      <p>These terms may be updated from time to time. The date at the top of this page reflects the most recent revision. Continued use of the Bot after changes are posted constitutes acceptance of the updated terms.</p>
+    </section>
+
+    <hr class="divider">
+
+    <section id="contact">
+      <div class="section-label">Contact</div>
+      <h2>Questions?</h2>
+      <p>If you have any questions about these terms or wish to request data deletion, please contact the Bot operator through the Discord server where you encountered the Bot.</p>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <p>© 2026 The Thronekeeper &nbsp;·&nbsp; Not affiliated with <a href="https://discord.com" target="_blank" rel="noopener">Discord</a> or <a href="https://openai.com" target="_blank" rel="noopener">OpenAI</a></p>
+</footer>
+
+</body>
+</html>
